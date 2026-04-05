@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #0f172a;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    color: #fff;
+    z-index: 100;
+}
+
+.right_container ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+}
+
+.right_container li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.right_container li a:hover {
+    color: #42e2a6;
+}
+
+.right_container i {
+    color: #facc15;
+}
+
+.left_container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.left_container span {
+    font-size: 25px;
+    font-weight: bold;
+    color: #42e2a6
+}
+
+.left_container i {
+    font-size: 25px;
+    color: #42e2a6;
+}
+
+.header_contain {
+    width: 100%;
+    height: calc(100vh - 300px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.header_contain h1 {
+    font-size: 70px;
+    font-weight: bold;
+    color: #42e2a6;
+}
+
+.header_contain p {
+    font-size: 20px;
+    color: #42e2a6;
+}
+
+.btnS {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.btnS button {
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btnS button:first-child {
+    background-color: #42e2a6;
+    color: #0f172a;
+}
+
+.btnS button:first-child:hover {
+    background-color: #2b755a;
+    transition: 0.5s;
+}
+
+.btnS button:last-child {
+    background-color: #1e293b;
+    color: #42e2a6;
+}
+
+.btnS button:last-child:hover {
+    background-color: #0f172a;
+    transition: 0.5s;
+}
+
+
+.features_container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    color: #42e2a6;
+}
+
+.features {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.feature {
+    background-color: #1e293b;
+    width: 500px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    padding: 20px;
+}
+
+.feature p {
+    color: white;
+}
+
+.feature .explore {
+    color: #42e2a6;
+}
+
+.features_container h2 {
+    color: #42e2a6;
+    font-size: 35px;
+}
+
+.main-icon {
+    padding: 10px;
+    width: 70px;
+    height: 70px;
+    background-color: #28354b;
+    font-size: 50px;
+    border-radius: 20px;
+    color: #42e2a6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.feature h3 {
+    font-size: 20px;
+}
+
+.feature p {
+    font-size: 18px;
+}
+
+.point {
+    width: 100%;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: #096543;
+    color: white;
+    margin-top: 50px;
+}
+
+.point .point-icons {
+    font-size: 40px;
+}
+
+.point h3 {
+    font-size: 40px;
+}
+
+.point p {
+    font-size: 20px;
+}
+
+.point-btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+}
+
+.point-btn1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 300px;
+    height: 50px;
+    border-radius: 30px;
+}
+
+.point-btn1:nth-child(1) {
+    background-color: white;
+    color: #095a3c;
+}
+
+.point-btn1:nth-child(2) {
+    border: 1px solid white;
+    width: 250px;
+}
+
+.point-btn1:nth-child(2):hover {
+    background-color: white;
+    color: #095a3c;
+    transition: 0.5s;
+}
+
+.footer {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: rgb(169, 168, 168);
+    padding: 0 20px 30px;
+}
+
+.name_linkedin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer p {
+    font-size: 18px;
+}
+
+.footer p span {
+    color: #42e2a6;
+}
+
+@media (max-width: 768px) {
+    nav {
+        position: relative;
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 15px;
+    }
+
+    .left_container {
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .right_container ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .right_container i {
+        position: absolute;
+        right: 15px;
+        top: 20px;
+        font-size: 22px;
+        color: #facc15;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .feature {
+        width: 90%;
+    }
+
+    .header_contain h1 {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .header_contain p {
+        text-align: center;
+    }
+
+    .btnS {
+        flex-direction: column;
+    }
+    .point {
+        height: auto;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .point p {
+        text-align: center;
+    }
+
+    .point-btn {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .btnS {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+}

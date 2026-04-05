@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #0f172a;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    nav {
+        position: fixed;
+        width: 100%;
+        height: 70px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background-color: #0f172a;
+        border-radius: 10px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+        color: #fff;
+        z-index: 100;
+    }
+
+    .right_container ul {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        font-size: 20px;
+    }
+
+    .right_container li a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .right_container li a:hover {
+        color: #42e2a6;
+    }
+
+    .right_container i {
+        color: #facc15;
+    }
+
+    .left_container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .left_container span {
+        font-size: 25px;
+        font-weight: bold;
+        color: #42e2a6
+    }
+
+    .left_container i {
+        font-size: 25px;
+        color: #42e2a6;
+    }
+
+    #Quran {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        height: calc(100vh - 300px);
+
+        h1 {
+            color: #42e2a6;
+            font-size: 40px;
+        }
+
+        p {
+            color: rgb(169, 168, 168);
+            font-size: 18px;
+        }
+
+        .search {
+            display: flex;
+            align-items: center;
+            max-width: 600px;
+            width: 90%;
+            margin: 40px auto;
+            border: 2px solid #42e2a6;
+            border-radius: 10px;
+            padding: 10px 15px;
+            background-color: #0f172a;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .search i {
+            color: #42e2a6;
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+
+        .search input[type="search"] {
+            flex-grow: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #ffffff;
+            font-size: 1.1rem;
+            padding: 5px 0;
+        }
+
+        .search input[type="search"]::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+            font-style: italic;
+        }
+
+        .search:focus-within {
+            border-color: #7BE0C6;
+        }
+    }
+
+    @media (max-width: 768px) {
+    nav {
+        position: relative;
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 15px;
+    }
+
+    .left_container {
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .right_container ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .right_container i {
+        position: absolute;
+        right: 15px;
+        top: 20px;
+        font-size: 22px;
+        color: #facc15;
+    }
+    #Quran{
+       width: 90%;
+       margin: auto;
+      
+       p{
+        text-align: center;
+       }
+    }
+}
+</style>
+
+<body>
+
+    <nav>
+        <div class="left_container">
+            <i class="fas fa-quran"></i>
+            <span>Sci-Code Islamic</span>
+        </div>
+        <div class="right_container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quran.html">Quran</a></li>
+                <li><a href="">Prayer Times</a></li>
+                <li><a href="Mosques.html">Mosques</a></li>
+                <li><a href="Azkar.html">azkar</a></li>
+                <i class="fas fa-sun"></i>
+
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <section id="Quran">
+        <h1>The Holy Quran</h1>
+        <p>Explore the divine revelations of Allah through the 114 surahs of the Holy Quran</p>
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="search surahs ....">
+        </div>
+    </section>
+</body>
+
+</html>
